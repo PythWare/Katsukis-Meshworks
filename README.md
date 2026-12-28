@@ -12,7 +12,7 @@ Oh and Katsuki's Meshworks is coded in Dart and C, there's no dependencies. When
 
 # Features
 
-View the damn screenshots, i'm not going to hold your hand with a description for everything! The quicky is you can mod each part of the body for men and women with extensive capabilities such as skin oil, shine, reflection, pores/fine lines, sweat, wetness, glow, etc. You can increase or decrease the size of parts of the body, can even give new shapes since you're sculpting. Want to make your men/women more muscular, your women less or more voluptuous, turn your men into himbos, or perhaps make Dong Zhuo skinny? You can do it all!
+View the damn screenshots, i'm not going to hold your hand with a description for everything! The quicky is you can mod each part of the body for men and women with extensive capabilities such as physics (jiggle and such), skin oil, shine, reflection, pores/fine lines, sweat, wetness, glow, etc. You can increase or decrease the size of parts of the body, can even give new shapes since you're sculpting. Want to make your men/women more muscular, your women less or more voluptuous, turn your men into himbos, or perhaps make Dong Zhuo skinny? You can do it all!
 
 # Example screenshots
 
