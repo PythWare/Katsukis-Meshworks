@@ -2,7 +2,7 @@
 
 Katsuki's Meshworks is Luxurious Modding Software For Dynasty Warriors 9 Empires, specifically for modding G1Ms and porting GLB models to DW9E. It's software meant to surpass Bodyslide but for DW9E. It also pairs well with my AlembicSensLabs repository
 
-KM is inspired by Skyrim's Bodyslide, I wanted the same potential as Skyrim modders for modding the bodies of men and women in DW9E. So I poured over 4,000 hours reversing the G1M, G1T, G1S, G2S, etc formats Omega Force uses and it paid off, modders will soon be able to experience true customizing of bodies for DW9E characters far beyond what Omega Force ever allowed
+KM is inspired by Skyrim's Bodyslide, I wanted the same potential as Skyrim modders for modding the bodies of men and women in DW9E but I wanted to make it even better tha Bodyslide. So I poured over 4,000 hours reversing the G1M, G1T, G1S, G2S, etc formats Omega Force uses and it paid off, modders will soon be able to experience true customizing of bodies for DW9E characters far beyond what Omega Force ever allowed
 
 This like all my software and tools is manually coded, no AI was used! Nothing against vibecoders but I love learning and I refuse to let someone esle do the work for me!
 
@@ -12,29 +12,37 @@ Oh and Katsuki's Meshworks is coded in Dart and C, there's no dependencies. When
 
 # Features
 
-View the damn screenshots, i'm not going to hold your hand with a description for everything! The quicky is you can mod each part of the body for men and women with extensive capabilities such as physics (jiggle and such), skin oil, shine, reflection, pores/fine lines, sweat, wetness, glow, etc. You can increase or decrease the size of parts of the body, can even give new shapes since you're sculpting. Want to make your men/women more muscular, your women less or more voluptuous, turn your men into himbos, or perhaps make Dong Zhuo skinny? You can do it all!
+View the damn screenshots, i'm not going to hold your hand with a description for everything! The quicky is you can mod each part of the body for men and women with extensive capabilities such as physics (jiggle and such), skin oil, shine, reflection, pores/fine lines, sweat, wetness, glow, etc. You even get features Bodyslide never had like Adipose, Glandular density, etc. Nothing against Bodyslide but this is the true successor for body modding! You can increase or decrease the size of parts of the body, can even give new shapes since you're sculpting. Want to make your men/women more muscular, your women less or more voluptuous, turn your men into himbos, or perhaps make Dong Zhuo skinny? You can do it all!
 
 # Example screenshots
 
-<img width="1919" height="1077" alt="1" src="https://github.com/user-attachments/assets/c754ea0a-ef2e-4e11-bcfa-755adbec4cd6" />
+<img width="1918" height="1080" alt="1" src="https://github.com/user-attachments/assets/2f36bcb4-5324-4362-80f6-6c0b8219399c" />
 
-<img width="1913" height="1080" alt="2" src="https://github.com/user-attachments/assets/bc9e0173-1517-4f97-8645-3079d1e60f72" />
+<img width="1915" height="1080" alt="2" src="https://github.com/user-attachments/assets/daeaa751-5c10-4dbc-ab59-b0aebabfda6f" />
 
-<img width="1920" height="1080" alt="3" src="https://github.com/user-attachments/assets/71b4e5ae-5a62-4bd7-9abe-dc47130d4577" />
+<img width="1919" height="1080" alt="3" src="https://github.com/user-attachments/assets/0b1190a9-05d2-409b-bacf-6a852c5cde8c" />
 
-<img width="1917" height="1080" alt="4" src="https://github.com/user-attachments/assets/3551bf89-1734-4c3b-a91c-0f038cac56c5" />
+<img width="1917" height="1079" alt="4" src="https://github.com/user-attachments/assets/797393d3-81a8-4ceb-b162-956d4a9cef17" />
 
-<img width="1918" height="1076" alt="5" src="https://github.com/user-attachments/assets/090977da-3885-401c-880f-184d6834697d" />
+<img width="1915" height="1080" alt="5" src="https://github.com/user-attachments/assets/13068006-b8f6-4ff5-85a1-b3c3ce3be016" />
 
-<img width="1919" height="1080" alt="6" src="https://github.com/user-attachments/assets/488e3a54-252a-4253-a617-6b6f188e9fc8" />
+<img width="1915" height="1080" alt="6" src="https://github.com/user-attachments/assets/182af230-09fb-43ca-b50f-3429ae18ee08" />
 
-<img width="1918" height="1079" alt="7" src="https://github.com/user-attachments/assets/f67cea96-df75-44eb-bf82-804960e61987" />
+<img width="1914" height="1076" alt="7" src="https://github.com/user-attachments/assets/1f376dcd-b6c4-4b77-8f43-e5aef76d2b91" />
 
-<img width="1280" height="720" alt="20261228154132_1" src="https://github.com/user-attachments/assets/f9b567a9-9799-42c1-89ee-025ad5fb1cec" />
+<img width="1915" height="1080" alt="8" src="https://github.com/user-attachments/assets/f3057cab-77fe-4c31-a7de-c8b826586680" />
 
-<img width="1280" height="720" alt="20261228154139_1" src="https://github.com/user-attachments/assets/9200bb2f-7f49-461c-8ccd-bc369c653586" />
+# The Adipose example for thighs
 
-<img width="1280" height="720" alt="20261228154145_1" src="https://github.com/user-attachments/assets/02b8a3bb-6bb2-4b3f-b3f4-ad21f1245107" />
+I'm not going to explain what adipose is, learn your damn anatomy if you don't already know! As you see in the screenshot below, this is Zhurong with high adipose settings. This is completely different from merely inflating the size of the mesh. True diversity for the body means far more than just being able to enlarge or shrink the mesh, you must be able to define the adipose percentage, which is what Katsuki's Meshworks can do
+
+<img width="1914" height="1080" alt="9" src="https://github.com/user-attachments/assets/3e71770d-8d75-40ca-92c0-ca9b0c37fc34" />
+
+# An example without Adipose for thighs
+
+As you see in the image below when using the same percentages but without Adipose being used, Zhurong's legs look more like a bodybuilder's. That's fine for anyone who wants large muscular legs but someone wanting large and soft thighs would use Adipose
+
+<img width="1916" height="1080" alt="zhu2" src="https://github.com/user-attachments/assets/11eeda07-15c5-4334-b807-d8943ebc1e78" />
 
 # Yang Xiao Long ingame thanks to Katsuki's Meshworks (she even keeps her original animations for custom movesets!)
 
