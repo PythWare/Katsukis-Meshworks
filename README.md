@@ -1,8 +1,8 @@
 # Katsuki's Meshworks
 
-Katsuki's Meshworks is Luxurious Modding Software For Dynasty Warriors 9 Empires, specifically for modding G1Ms and porting GLB models to DW9E. It's software meant to surpass Bodyslide but for DW9E. It also pairs well with my AlembicSensLabs repository
+Katsuki's Meshworks is Luxurious Modding Software For Dynasty Warriors 9 Empires and soon the Yakuza games, specifically for modding G1Ms (also GMDs for Yakuza games) and porting GLB models to DW9E. It's software meant to surpass Bodyslide but for DW9E/Yakuza games. It also pairs well with my AlembicSensLabs repository
 
-KM is inspired by Skyrim's Bodyslide, I wanted the same potential as Skyrim modders for modding the bodies of men and women in DW9E but I wanted to make it even better tha Bodyslide. So I poured over 4,000 hours reversing the G1M, G1T, G1S, G2S, etc formats Omega Force uses and it paid off, modders will soon be able to experience true customizing of bodies for DW9E characters far beyond what Omega Force ever allowed
+KM is inspired by Skyrim's Bodyslide, I wanted the same potential as Skyrim modders for modding the bodies of men and women in DW9E but I wanted to make it even better than Bodyslide. So I poured over 4,000 hours reversing the G1M, G1T, G1S, G2S, etc formats Omega Force uses and it paid off, modders will soon be able to experience true customizing of bodies for DW9E characters far beyond what Omega Force ever allowed
 
 This like all my software and tools is manually coded, no AI was used! Nothing against vibecoders but I love learning and I refuse to let someone esle do the work for me!
 
@@ -12,7 +12,7 @@ Oh and Katsuki's Meshworks is coded in Dart and C, there's no dependencies. When
 
 # Features
 
-View the damn screenshots, i'm not going to hold your hand with a description for everything! The quicky is you can mod each part of the body for men and women with extensive capabilities such as physics (jiggle and such), skin oil, shine, reflection, pores/fine lines, sweat, wetness, glow, etc. You even get features Bodyslide never had like Adipose, Glandular density, etc. Nothing against Bodyslide but this is the true successor for body modding! You can increase or decrease the size of parts of the body, can even give new shapes since you're sculpting. Want to make your men/women more muscular, your women less or more voluptuous, turn your men into himbos, or perhaps make Dong Zhuo skinny? You can do it all!
+View the damn screenshots, i'm not going to hold your hand with a description for everything! The quicky is you can mod each part of the body for men and women with extensive capabilities such as physics (jiggle and such), soft body, skin oil, shine, reflection, pores/fine lines, sweat, wetness, glow, etc. You even get features Bodyslide never had like Adipose, Glandular density, etc. Nothing against Bodyslide but this is the true successor for body modding! You can increase or decrease the size of parts of the body, can even give new shapes since you're sculpting. Want to make your men/women more muscular, your women less or more voluptuous, turn your men into himbos, or perhaps make Dong Zhuo skinny? You can do it all!
 
 # Example screenshots
 
