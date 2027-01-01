@@ -1,6 +1,6 @@
 # Katsuki's Meshworks
 
-Katsuki's Meshworks is Luxurious Modding Software For Dynasty Warriors 9 Empires and soon the Yakuza games, specifically for modding G1Ms (also GMDs for Yakuza games) and porting GLB models to DW9E. It's software meant to surpass Bodyslide but for DW9E/Yakuza games. It also pairs well with my AlembicSensLabs repository
+Katsuki's Meshworks is Luxurious Modding Software For Dynasty Warriors 9 Empires and soon the Yakuza games, specifically for modding G1Ms (also GMDs for Yakuza games) and porting GLB models to DW9E. It's software meant to surpass Bodyslide but for DW9E/Yakuza games. It also pairs well with my AlembicSensLabs repository.
 
 KM is inspired by Skyrim's Bodyslide, I wanted the same potential as Skyrim modders for modding the bodies of men and women in DW9E but I wanted to make it even better than Bodyslide. So I poured over 4,000 hours reversing the G1M, G1T, G1S, G2S, etc formats Omega Force uses and it paid off, modders will soon be able to experience true customizing of bodies for DW9E characters far beyond what Omega Force ever allowed
 
@@ -32,17 +32,27 @@ View the damn screenshots, i'm not going to hold your hand with a description fo
 
 <img width="1915" height="1080" alt="8" src="https://github.com/user-attachments/assets/f3057cab-77fe-4c31-a7de-c8b826586680" />
 
+<img width="1911" height="1080" alt="10" src="https://github.com/user-attachments/assets/c00e3349-e470-49fe-885f-a966de9b2171" />
+
+<img width="1916" height="1079" alt="12" src="https://github.com/user-attachments/assets/32f5eab3-64fd-4534-975b-41825c45e955" />
+
+<img width="1913" height="1074" alt="13" src="https://github.com/user-attachments/assets/51de3f9e-9359-44bf-a032-63ddd00c0609" />
+
 # The Adipose example for thighs
 
-I'm not going to explain what adipose is, learn your damn anatomy if you don't already know! As you see in the screenshot below, this is Zhurong with high adipose settings. This is completely different from merely inflating the size of the mesh. True diversity for the body means far more than just being able to enlarge or shrink the mesh, you must be able to define the adipose percentage, which is what Katsuki's Meshworks can do
+I'm not going to explain what adipose is, learn your damn anatomy if you don't already know! As you see in the screenshots below, this is Zhurong and a Hostess (Noa, Yakuza 4) with high adipose settings. This is completely different from merely inflating the size of the mesh. True diversity for the body means far more than just being able to enlarge or shrink the mesh, you must be able to define the adipose percentage, which is what Katsuki's Meshworks can do
 
 <img width="1914" height="1080" alt="9" src="https://github.com/user-attachments/assets/3e71770d-8d75-40ca-92c0-ca9b0c37fc34" />
 
+<img width="1915" height="1080" alt="11" src="https://github.com/user-attachments/assets/1c9f0b6a-f856-4046-a471-2ef6b2dfaed8" />
+
 # An example without Adipose for thighs
 
-As you see in the image below when using the same percentages but without Adipose being used, Zhurong's legs look more like a bodybuilder's. That's fine for anyone who wants large muscular legs but someone wanting large and soft thighs would use Adipose
+As you see in the images below when using the same percentages (150% for Zhurong, 130% for Noa) but without Adipose being used, Zhurong's/Noa's legs look more like a bodybuilder's. That's fine for anyone who wants large muscular legs but someone wanting large and soft thighs would use Adipose
 
 <img width="1916" height="1080" alt="zhu2" src="https://github.com/user-attachments/assets/11eeda07-15c5-4334-b807-d8943ebc1e78" />
+
+<img width="1920" height="1080" alt="14" src="https://github.com/user-attachments/assets/72ace731-7218-4c3c-87a5-56cede7cbd55" />
 
 # Yang Xiao Long ingame thanks to Katsuki's Meshworks (she even keeps her original animations for custom movesets!)
 
