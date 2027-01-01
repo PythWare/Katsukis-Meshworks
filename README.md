@@ -1,6 +1,6 @@
 # Katsuki's Meshworks
 
-Katsuki's Meshworks is Luxurious Modding Software For Dynasty Warriors 9 Empires and soon the Yakuza games, specifically for modding G1Ms (also GMDs for Yakuza games) and porting GLB models to DW9E. It's software meant to surpass Bodyslide but for DW9E/Yakuza games. It also pairs well with my AlembicSensLabs repository.
+Katsuki's Meshworks is Luxurious Modding Software For Dynasty Warriors 9 Empires and soon the Yakuza games, specifically for modding G1Ms (also GMDs for Yakuza games) and porting GLB models to DW9E. It's software meant to surpass Bodyslide but for DW9E/Yakuza games. It also pairs well with my AlembicSensLabs repository. Screenshots further down for DW9E's G1Ms and Yakuza's GMDs
 
 KM is inspired by Skyrim's Bodyslide, I wanted the same potential as Skyrim modders for modding the bodies of men and women in DW9E but I wanted to make it even better than Bodyslide. So I poured over 4,000 hours reversing the G1M, G1T, G1S, G2S, etc formats Omega Force uses and it paid off, modders will soon be able to experience true customizing of bodies for DW9E characters far beyond what Omega Force ever allowed
 
